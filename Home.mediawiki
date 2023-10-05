@@ -1,0 +1,6 @@
+Welcome to wiki
+
+These names must be unique across all CTOS based products. Before adding a setting to the NX50 project, or any derivative, the name must be checked against this list. If the setting name and abbreviation is found to be unique it must be added to this list.
+
+=Overview=
+MIT stands for Mobile Identity token. It is a 64-bit number that is used to uniquely identify a mobile. The MIT is issued to the unit during the MIT Registration Process(MRP) with the primary base. The MIT is then stored by the mobile on it's own memory as well as inside a separate non-volatile device. Currently this is the SIM card, but in future SIM-less systems this could be a device that forms part of the unit harness.
